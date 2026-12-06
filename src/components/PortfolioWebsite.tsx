@@ -124,11 +124,6 @@ const projects = [{
   stack: ["Java", "Android", "USB"]
 }];
 const experience = [{
-  period: "OCT 2026 — PRESENT",
-  role: "Senior Software Engineer",
-  company: "Troth Fintech",
-  description: "Working in the technology team within the fintech domain."
-}, {
   period: "DEC 2025 — SEP 2026",
   role: "Senior React Native Developer (Full Stack)",
   company: "Block Stack Pvt. Ltd.",
@@ -269,7 +264,7 @@ export const PortfolioWebsite = () => {
             <SectionHeading number="04" eyebrow="Career journey" title="Experience that keeps moving forward." description="Progressive experience across mobile product development, communication platforms and fintech technology." />
             <div className="relative mx-auto max-w-4xl">
               <div className="absolute bottom-8 left-[7px] top-3 w-px bg-blue-200 sm:left-[111px]" />
-              <div className="space-y-5">{experience.map((item, index) => <article key={item.company} className="relative grid gap-3 pl-9 sm:grid-cols-[112px_1fr] sm:gap-8 sm:pl-0"><span className="absolute left-0 top-2 h-4 w-4 rounded-full border-[4px] border-blue-500 bg-white shadow sm:left-[104px]" /><div className="pt-1 font-mono text-[10px] font-bold tracking-wide text-blue-700">{item.period}</div><div className="rounded-3xl border border-blue-100 bg-white p-6 shadow-sm sm:p-7"><div className="flex flex-wrap items-start justify-between gap-3"><div><h3 className="text-lg font-semibold tracking-tight text-slate-950">{item.role}</h3><div className="mt-1 text-sm font-semibold text-blue-700">{item.company}</div></div>{index === 0 ? <span className="rounded-full bg-emerald-50 px-3 py-1 text-[9px] font-bold uppercase tracking-widest text-emerald-700">Current</span> : null}</div><p className="mt-4 text-sm leading-7 text-slate-500">{item.description}</p></div></article>)}</div>
+              <div className="space-y-5">{experience.map(item => <article key={item.company} className="relative grid gap-3 pl-9 sm:grid-cols-[112px_1fr] sm:gap-8 sm:pl-0"><span className="absolute left-0 top-2 h-4 w-4 rounded-full border-[4px] border-blue-500 bg-white shadow sm:left-[104px]" /><div className="pt-1 font-mono text-[10px] font-bold tracking-wide text-blue-700">{item.period}</div><div className="rounded-3xl border border-blue-100 bg-white p-6 shadow-sm sm:p-7"><div className="flex flex-wrap items-start justify-between gap-3"><div><h3 className="text-lg font-semibold tracking-tight text-slate-950">{item.role}</h3><div className="mt-1 text-sm font-semibold text-blue-700">{item.company}</div></div></div><p className="mt-4 text-sm leading-7 text-slate-500">{item.description}</p></div></article>)}</div>
             </div>
           </div>
         </section>
