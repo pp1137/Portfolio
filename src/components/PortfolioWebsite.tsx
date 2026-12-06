@@ -1,5 +1,5 @@
 import { useState } from "react";
-type IconName = "arrow" | "mail" | "github" | "linkedin" | "spark" | "code" | "chevron" | "check" | "pin" | "menu" | "close";
+type IconName = "arrow" | "mail" | "github" | "linkedin" | "whatsapp" | "spark" | "code" | "chevron" | "check" | "pin" | "menu" | "close";
 function Icon({
   name,
   className = "h-4 w-4"
@@ -22,6 +22,7 @@ function Icon({
     mail: <><rect x="3" y="5" width="18" height="14" rx="2" /><path d="m3 7 9 6 9-6" /></>,
     github: <><path d="M9 19c-4.3 1.4-4.3-2.5-6-3" /><path d="M15 21v-3.5c0-1 .1-1.5-.5-2 3.3-.4 6.5-1.6 6.5-7A5.4 5.4 0 0 0 19.5 5 5 5 0 0 0 19.4 1S18.2.6 15 3a13.4 13.4 0 0 0-6 0C5.8.6 4.6 1 4.6 1A5 5 0 0 0 4.5 5 5.4 5.4 0 0 0 3 8.5c0 5.4 3.2 6.6 6.5 7-.6.5-.6 1.2-.5 2V21" /></>,
     linkedin: <><path d="M4 9v11" /><path d="M4 5v.01" /><path d="M9 20v-6.2c0-2.1 1.1-3.4 3-3.4s3 1.3 3 3.4V20" /><path d="M9 11v9" /><path d="M15 14v-1.2c0-2.1 1.1-3.4 3-3.4s3 1.3 3 3.4V20" /></>,
+    whatsapp: <><path d="M20.5 11.7a8.7 8.7 0 0 1-12.9 7.6L3 20l.8-4.4a8.7 8.7 0 1 1 16.7-3.9Z" /><path d="M8.5 8.2c.2-.5.4-.5.7-.5h.5c.2 0 .4.1.5.4l.7 1.7c.1.2.1.4-.1.6l-.5.6c-.2.2-.2.4 0 .6.5.8 1.2 1.5 2 2 .2.1.4.1.6-.1l.7-.8c.2-.2.4-.2.6-.1l1.6.8c.2.1.4.3.4.5 0 .3-.2 1-.7 1.4-.5.5-1.2.7-1.9.5-1-.2-2.3-.8-3.6-2-1.1-1-1.9-2.3-2.1-3.2-.2-.9.1-1.7.6-2.4Z" /></>,
     spark: <><path d="m12 3 1.7 5.3L19 10l-5.3 1.7L12 17l-1.7-5.3L5 10l5.3-1.7L12 3Z" /><path d="m19 16 .8 2.2L22 19l-2.2.8L19 22l-.8-2.2L16 19l2.2-.8L19 16Z" /></>,
     code: <><path d="m8 8-4 4 4 4" /><path d="m16 8 4 4-4 4" /><path d="m14 4-4 16" /></>,
     chevron: <path d="m7 10 5 5 5-5" />,
@@ -33,6 +34,8 @@ function Icon({
   return <svg {...common}>{paths[name]}</svg>;
 }
 const gmailHref = "https://mail.google.com/mail/?view=cm&fs=1&to=prashantpadhariya124@gmail.com";
+const whatsappHref = "https://wa.me/919276208548";
+const whatsappNumber = "+91 92762 08548";
 const navLinks = [{
   label: "About",
   href: "#about"
@@ -205,6 +208,7 @@ export const PortfolioWebsite = () => {
               <div className="mt-9 flex flex-wrap items-center gap-3">
                 <a href={gmailHref} target="_blank" rel="noreferrer" className="inline-flex items-center gap-3 rounded-full bg-blue-500 px-6 py-4 text-sm font-bold text-white shadow-xl shadow-blue-950/30 transition hover:-translate-y-0.5 hover:bg-blue-400"><Icon name="mail" /> Contact me <Icon name="arrow" /></a>
                 <a href="https://linkedin.com/in/prashant-p-a84100106" target="_blank" rel="noreferrer" className="inline-flex items-center gap-2 rounded-full border border-white/20 px-6 py-4 text-sm font-semibold text-slate-100 transition hover:border-blue-300/60 hover:bg-white/5"><Icon name="linkedin" /> LinkedIn</a>
+                <a href={whatsappHref} target="_blank" rel="noreferrer" className="inline-flex items-center gap-2 rounded-full border border-emerald-300/30 bg-emerald-400/10 px-6 py-4 text-sm font-semibold text-emerald-100 transition hover:bg-emerald-400/20"><Icon name="whatsapp" /> WhatsApp</a>
                 <a href="https://github.com/pp1137" target="_blank" rel="noreferrer" className="inline-flex items-center gap-2 rounded-full border border-white/20 px-6 py-4 text-sm font-semibold text-slate-100 transition hover:border-blue-300/60 hover:bg-white/5"><Icon name="github" /> GitHub</a>
               </div>
               <div className="mt-12 flex flex-wrap gap-x-8 gap-y-3 border-t border-white/10 pt-7 text-xs text-slate-400"><span className="inline-flex items-center gap-2"><Icon name="pin" className="h-4 w-4 text-blue-300" /> Ahmedabad, India</span><span>Open to remote opportunities</span><span>7+ years experience</span></div>
@@ -285,14 +289,14 @@ export const PortfolioWebsite = () => {
             <div className="absolute -right-20 -top-36 h-96 w-96 rounded-full border border-blue-300/15 shadow-[0_0_0_55px_rgba(59,130,246,.04),0_0_0_110px_rgba(59,130,246,.025)]" />
             <div className="relative grid gap-10 lg:grid-cols-[1fr_auto] lg:items-end">
               <div><div className="mb-4 text-xs font-bold uppercase tracking-[.22em] text-blue-300">06 / Get in touch</div><h2 className="max-w-2xl text-3xl font-semibold leading-tight tracking-[-.045em] sm:text-5xl">Have a product to build? Let’s connect.</h2><p className="mt-5 max-w-xl text-sm leading-7 text-slate-300">Open to conversations about Senior React Native, Mobile Application and Full Stack Mobile opportunities, including fintech and product engineering roles.</p><div className="mt-6 flex items-center gap-2 text-xs text-slate-400"><Icon name="pin" className="h-4 w-4 text-blue-300" /> Ahmedabad, India · Open to remote roles</div></div>
-              <div className="flex flex-col gap-3 sm:flex-row lg:flex-col"><a href={gmailHref} target="_blank" rel="noreferrer" className="inline-flex items-center justify-center gap-3 rounded-full bg-blue-500 px-6 py-4 text-sm font-bold text-white transition hover:bg-blue-400"><Icon name="mail" /> Email me <Icon name="arrow" /></a><a href="https://linkedin.com/in/prashant-p-a84100106" target="_blank" rel="noreferrer" className="inline-flex items-center justify-center gap-3 rounded-full border border-white/20 px-6 py-4 text-sm font-semibold text-white transition hover:bg-white/5"><Icon name="linkedin" /> Connect on LinkedIn</a></div>
+              <div className="flex flex-col gap-3 sm:flex-row lg:flex-col"><a href={gmailHref} target="_blank" rel="noreferrer" className="inline-flex items-center justify-center gap-3 rounded-full bg-blue-500 px-6 py-4 text-sm font-bold text-white transition hover:bg-blue-400"><Icon name="mail" /> Email me <Icon name="arrow" /></a><a href={whatsappHref} target="_blank" rel="noreferrer" className="inline-flex items-center justify-center gap-3 rounded-full bg-emerald-500 px-6 py-4 text-sm font-bold text-white transition hover:bg-emerald-400"><Icon name="whatsapp" /> WhatsApp · {whatsappNumber}</a><a href="https://linkedin.com/in/prashant-p-a84100106" target="_blank" rel="noreferrer" className="inline-flex items-center justify-center gap-3 rounded-full border border-white/20 px-6 py-4 text-sm font-semibold text-white transition hover:bg-white/5"><Icon name="linkedin" /> Connect on LinkedIn</a></div>
             </div>
           </div>
         </section>
       </main>
 
       <footer className="border-t border-slate-200 bg-white">
-        <div className="mx-auto flex max-w-7xl flex-col items-center justify-between gap-4 px-5 py-8 text-center sm:flex-row sm:px-8 sm:text-left lg:px-12"><div><div className="text-sm font-bold tracking-tight text-slate-900">Prashant Padhariya<span className="text-blue-600">.</span></div><div className="mt-1 text-[10px] text-slate-400">Senior Software Engineer · Fintech · Mobile Engineering</div></div><div className="flex items-center gap-5"><a href="https://github.com/pp1137" target="_blank" rel="noreferrer" aria-label="GitHub" className="text-slate-400 transition hover:text-blue-600"><Icon name="github" className="h-5 w-5" /></a><a href="https://linkedin.com/in/prashant-p-a84100106" target="_blank" rel="noreferrer" aria-label="LinkedIn" className="text-slate-400 transition hover:text-blue-600"><Icon name="linkedin" className="h-5 w-5" /></a><a href={gmailHref} target="_blank" rel="noreferrer" aria-label="Email" className="text-slate-400 transition hover:text-blue-600"><Icon name="mail" className="h-5 w-5" /></a></div><div className="text-[10px] text-slate-400">© {new Date().getFullYear()} Prashant Padhariya</div></div>
+        <div className="mx-auto flex max-w-7xl flex-col items-center justify-between gap-4 px-5 py-8 text-center sm:flex-row sm:px-8 sm:text-left lg:px-12"><div><div className="text-sm font-bold tracking-tight text-slate-900">Prashant Padhariya<span className="text-blue-600">.</span></div><div className="mt-1 text-[10px] text-slate-400">Senior Software Engineer · Fintech · Mobile Engineering</div></div><div className="flex items-center gap-5"><a href="https://github.com/pp1137" target="_blank" rel="noreferrer" aria-label="GitHub" className="text-slate-400 transition hover:text-blue-600"><Icon name="github" className="h-5 w-5" /></a><a href={whatsappHref} target="_blank" rel="noreferrer" aria-label="WhatsApp" className="text-slate-400 transition hover:text-emerald-600"><Icon name="whatsapp" className="h-5 w-5" /></a><a href="https://linkedin.com/in/prashant-p-a84100106" target="_blank" rel="noreferrer" aria-label="LinkedIn" className="text-slate-400 transition hover:text-blue-600"><Icon name="linkedin" className="h-5 w-5" /></a><a href={gmailHref} target="_blank" rel="noreferrer" aria-label="Email" className="text-slate-400 transition hover:text-blue-600"><Icon name="mail" className="h-5 w-5" /></a></div><div className="text-[10px] text-slate-400">© {new Date().getFullYear()} Prashant Padhariya</div></div>
       </footer>
     </div>;
 };
