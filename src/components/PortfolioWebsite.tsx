@@ -202,7 +202,7 @@ const HiringPortfolio = () => {
           <div className="absolute -bottom-72 left-[-10rem] -z-10 h-[540px] w-[540px] rounded-full bg-blue-600/15 blur-3xl" />
           <div className="mx-auto grid max-w-7xl gap-12 px-5 pb-20 pt-20 sm:px-8 sm:pb-24 sm:pt-28 lg:grid-cols-[1.3fr_.7fr] lg:items-center lg:gap-20 lg:px-12 lg:pb-32">
             <div>
-              <div className="mb-7 inline-flex items-center gap-3 rounded-full border border-blue-300/20 bg-blue-400/10 px-4 py-2 text-[10px] font-bold uppercase tracking-[.2em] text-blue-200"><span className="h-2 w-2 rounded-full bg-emerald-400 shadow-[0_0_0_5px_rgba(52,211,153,.12)]" /> Senior Software Engineer · For companies · Ahmedabad, India</div>
+              <div className="mb-7 inline-flex items-center gap-3 rounded-full border border-blue-300/20 bg-blue-400/10 px-4 py-2 text-[10px] font-bold uppercase tracking-[.2em] text-blue-200"><span className="h-2 w-2 rounded-full bg-emerald-400 shadow-[0_0_0_5px_rgba(52,211,153,.12)]" /> Senior Software Engineer · Ahmedabad, India</div>
               <h1 className="max-w-4xl text-5xl font-semibold leading-[1.02] tracking-[-.065em] sm:text-6xl lg:text-7xl xl:text-[86px]">Building digital products with <span className="bg-gradient-to-r from-blue-300 via-sky-200 to-cyan-300 bg-clip-text text-transparent">purpose.</span></h1>
               <p className="mt-7 max-w-2xl text-base leading-8 text-slate-300 sm:text-lg">I’m Prashant — a Senior React Native and Full Stack Mobile Developer with 7+ years of experience across <span className="font-semibold text-white">Fintech, mobile applications and real-time communication.</span></p>
               <div className="mt-9 flex flex-wrap items-center gap-3">
@@ -304,7 +304,7 @@ const HiringPortfolio = () => {
 function PortfolioHeader() {
   return <header className="sticky top-0 z-50 border-b border-white/10 bg-[#071a34]/95 text-white shadow-lg shadow-slate-950/10 backdrop-blur-xl">
     <div className="mx-auto flex h-[76px] max-w-7xl items-center justify-between px-5 sm:px-8 lg:px-12">
-      <a href="#top" className="flex items-center gap-3" aria-label="Client portfolio top">
+      <a href="#top" className="flex items-center gap-3" aria-label="Back to top">
         <span className="grid h-10 w-10 place-items-center rounded-xl border border-blue-300/30 bg-blue-500/20 text-sm font-black tracking-tight text-blue-100">PP</span>
         <span className="text-sm font-bold tracking-tight sm:text-base">Prashant Padhariya<span className="text-blue-400">.</span><span className="mt-0.5 block text-[9px] font-medium uppercase tracking-[.2em] text-slate-400">Mobile & Fintech Engineering</span></span>
       </a>
@@ -338,7 +338,7 @@ function ClientPortfolio() {
         <div className="absolute inset-0 -z-10 opacity-30" style={{ backgroundImage: "linear-gradient(rgba(148,163,184,.10) 1px, transparent 1px), linear-gradient(90deg, rgba(148,163,184,.10) 1px, transparent 1px)", backgroundSize: "54px 54px" }} />
         <div className="mx-auto grid max-w-7xl gap-10 px-5 pb-20 pt-20 sm:px-8 sm:pb-24 sm:pt-28 lg:grid-cols-[1.15fr_.85fr] lg:items-center lg:gap-16 lg:px-12">
           <div>
-            <div className="mb-7 inline-flex items-center gap-3 rounded-full border border-blue-300/20 bg-blue-400/10 px-4 py-2 text-[10px] font-bold uppercase tracking-[.2em] text-blue-200"><span className="h-2 w-2 rounded-full bg-emerald-400" /> For clients & product teams</div>
+            <div className="mb-7 inline-flex items-center gap-3 rounded-full border border-blue-300/20 bg-blue-400/10 px-4 py-2 text-[10px] font-bold uppercase tracking-[.2em] text-blue-200"><span className="h-2 w-2 rounded-full bg-emerald-400" /> Product engineering & delivery</div>
             <h1 className="max-w-4xl text-5xl font-semibold leading-[1.03] tracking-[-.065em] sm:text-6xl lg:text-7xl">Let’s turn your product idea into a <span className="bg-gradient-to-r from-blue-300 via-sky-200 to-cyan-300 bg-clip-text text-transparent">working experience.</span></h1>
             <p className="mt-7 max-w-2xl text-base leading-8 text-slate-300 sm:text-lg">I bring 7+ years of hands-on experience building mobile and connected products across fintech, Android, iOS, VoIP and real-time communication. I can work with your team on focused features or end-to-end mobile delivery.</p>
             <div className="mt-9 flex flex-wrap gap-3"><a href={whatsappHref} target="_blank" rel="noreferrer" className="inline-flex items-center gap-3 rounded-full bg-emerald-500 px-6 py-4 text-sm font-bold text-white transition hover:bg-emerald-400"><Icon name="whatsapp" /> Discuss a project <Icon name="arrow" /></a><a href={gmailHref} target="_blank" rel="noreferrer" className="inline-flex items-center gap-3 rounded-full border border-white/20 px-6 py-4 text-sm font-semibold text-white transition hover:border-blue-300/60 hover:bg-white/5"><Icon name="mail" /> Email me</a></div>
@@ -383,12 +383,12 @@ function ClientPortfolio() {
         </div>
       </section>
     </main>
-    <footer className="border-t border-slate-200 bg-white"><div className="mx-auto flex max-w-7xl flex-col items-center justify-between gap-4 px-5 py-8 text-center sm:flex-row sm:px-8 sm:text-left lg:px-12"><div><div className="text-sm font-bold tracking-tight text-slate-900">Prashant Padhariya<span className="text-blue-600">.</span></div><div className="mt-1 text-[10px] text-slate-400">Client portfolio · Mobile & fintech engineering</div></div><div className="text-xs font-semibold text-slate-500">Available for mobile & fintech product work</div><div className="text-[10px] text-slate-400">© {new Date().getFullYear()} Prashant Padhariya</div></div></footer>
+    <footer className="border-t border-slate-200 bg-white"><div className="mx-auto flex max-w-7xl flex-col items-center justify-between gap-4 px-5 py-8 text-center sm:flex-row sm:px-8 sm:text-left lg:px-12"><div><div className="text-sm font-bold tracking-tight text-slate-900">Prashant Padhariya<span className="text-blue-600">.</span></div><div className="mt-1 text-[10px] text-slate-400">Mobile & fintech engineering</div></div><div className="text-xs font-semibold text-slate-500">Available for mobile & fintech product work</div><div className="text-[10px] text-slate-400">© {new Date().getFullYear()} Prashant Padhariya</div></div></footer>
   </div>;
 }
 
 export const PortfolioWebsite = () => {
   const path = window.location.pathname.toLowerCase().replace(/\/+$/, "");
-  if (path.endsWith("/clients")) return <ClientPortfolio />;
+  if (path.endsWith("/work")) return <ClientPortfolio />;
   return <HiringPortfolio />;
 };
