@@ -1,6 +1,6 @@
 # Prashant Padhariya — Professional Portfolio
 
-**Live website:** https://pp1137.github.io/Portfolio/
+**Portfolio website URL:** https://pp1137.github.io/Portfolio/ (available after enabling GitHub Pages)
 
 Senior React Native Developer | Full Stack Mobile Developer  
 Ahmedabad, India · Open to remote opportunities
