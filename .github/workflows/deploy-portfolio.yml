@@ -45,6 +45,12 @@ jobs:
       - name: Build portfolio
         run: npm run build
 
+      - name: Create audience-specific route entry points
+        run: |
+          mkdir -p dist/hiring dist/clients
+          cp dist/index.html dist/hiring/index.html
+          cp dist/index.html dist/clients/index.html
+
       - name: Configure GitHub Pages
         uses: actions/configure-pages@v5
 
